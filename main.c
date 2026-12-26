@@ -1,8 +1,8 @@
 #include "raylib.h"
 
-#define SCREEN_WIDHT 800
-#define SCREEN_HEIGHT 400
- 
+#define SCREEN_WIDHT 500
+#define SCREEN_HEIGHT 800
+
 int main(void){
 
     InitWindow(SCREEN_WIDHT, SCREEN_HEIGHT, "Space Invaders");
