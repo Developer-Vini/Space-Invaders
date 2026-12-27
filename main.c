@@ -1,18 +1,21 @@
 #include "raylib.h"
-
-#define SCREEN_WIDHT 500
-#define SCREEN_HEIGHT 800
+#include "player.h"
 
 int main(void){
+    const int screenWidht = 500;
+    const int screenHeight = 800;
 
-    InitWindow(SCREEN_WIDHT, SCREEN_HEIGHT, "Space Invaders");
+    InitWindow(screenWidht, screenHeight, "Space Invaders");
+
+    Player player;
+    initPlayer(&player);
 
     while (!WindowShouldClose()){
         ClearBackground(BLACK);
         BeginDrawing();
-            DrawText("Space invaders", 400, 250, 20, RAYWHITE);
+            drawPlayer(&player);
         EndDrawing();
     }
-    
+     
     return 0;
 }

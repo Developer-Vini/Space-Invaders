@@ -11,5 +11,5 @@ typedef struct
 } Player;
 
 void initPlayer(Player *player);
-
+void drawPlayer(Player *player);
 #endif
