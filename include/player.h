@@ -3,6 +3,7 @@
 
 #include "raylib.h"
 
+
 typedef struct
 {
     float xPosition;
