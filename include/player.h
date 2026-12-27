@@ -1,6 +1,8 @@
 #ifndef PLAYER_H
 #define PLAYER_H
 
+#include "raylib.h"
+
 typedef struct
 {
     float xPosition;
@@ -8,6 +10,8 @@ typedef struct
     float speed;
     int width;
     int height;
+
+    Texture2D spritePlayer;
 } Player;
 
 void initPlayer(Player *player);
