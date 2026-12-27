@@ -2,22 +2,29 @@
 #include "raylib.h"
 
 void initPlayer(Player *player){
+    if(!player){
+        return;
+    }
+
     player->xPosition = 200; 
     player->yPosition = 400;
 
     player->height = 20;
     player->width = 20;
 
-    player->speed = 0.03f;
+    player->speed = 70;
 }
 
-void updatePlayer(Player *player){
+void updatePlayer(Player *player, float deltaTime){
+    if(!player){
+        return;
+    }
 
     if(IsKeyDown(KEY_A)){
-        player->xPosition -= player->speed;
+        player->xPosition -= player->speed * deltaTime;
     } 
     if(IsKeyDown(KEY_D)){
-        player->xPosition += player->speed;
+        player->xPosition += player->speed * deltaTime;
     }
 }
 

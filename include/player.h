@@ -11,6 +11,6 @@ typedef struct
 } Player;
 
 void initPlayer(Player *player);
-void updatePlayer(Player *player);
+void updatePlayer(Player *player, float deltaTime);
 void drawPlayer(Player *player);
 #endif

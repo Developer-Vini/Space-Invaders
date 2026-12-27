@@ -11,10 +11,11 @@ int main(void){
     initPlayer(&player);
 
     while (!WindowShouldClose()){
+        float deltaTime = GetFrameTime();
         ClearBackground(BLACK);
         BeginDrawing();
             drawPlayer(&player);
-            updatePlayer(&player);
+            updatePlayer(&player, deltaTime);
         EndDrawing();
     }
      
