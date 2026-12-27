@@ -14,6 +14,7 @@ int main(void){
         ClearBackground(BLACK);
         BeginDrawing();
             drawPlayer(&player);
+            updatePlayer(&player);
         EndDrawing();
     }
      
