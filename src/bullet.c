@@ -10,3 +10,14 @@ void initBullet(Bullet bullets[], int count){
         bullets[i].active = false;
     }
 }
+void spawBullet(Bullet bullets[], int count, float x, float y){
+    for(int i = 0; i < count; i++){
+        bullets[i].x = x;
+        bullets[i].y = y;
+        bullets[i].speed = 450.0f;
+        bullets[i].widht = 4;
+        bullets[i].height = 12;
+        bullets[i].active = true;
+        break;
+    }
+}
