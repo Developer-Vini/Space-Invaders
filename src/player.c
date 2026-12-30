@@ -35,7 +35,7 @@ void updatePlayer(Player *player, float deltaTime){
         player->xPosition += player->speed * deltaTime;
     }
 
-    updateFire(player);
+    // updateFire(player);
     // if(IsKeyDown(KEY_S)){
     //     player->yPosition += player->speed * deltaTime;
     //     printf("POSICAO Y: %.2f", player->yPosition);

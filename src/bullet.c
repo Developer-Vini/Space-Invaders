@@ -21,3 +21,25 @@ void spawBullet(Bullet bullets[], int count, float x, float y){
         break;
     }
 }
+void updateBullets(Bullet bullets[], int count, float deltaTime){
+    for(int i = 0; i < count; i++){
+        if(!bullets[i].active){
+            continue;
+        }
+
+        bullets[i].y -= bullets[i].speed * deltaTime;
+        
+        
+        if(bullets[i].y + bullets[i].height < 0.0f){
+            bullets[i].active = false;
+        } 
+    }
+}
+
+void drawBullets(const Bullet bullets[], int count){
+    for(int i = 0; i < count; i++){
+        if(bullets[i].active){
+            DrawRectangle((int)bullets[i].x, (int)bullets[i].y, bullets[i].widht, bullets[i].height, YELLOW);
+        }
+    }
+}

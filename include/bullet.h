@@ -18,5 +18,6 @@ typedef struct {
 
 void initBullet(Bullet bullets[], int count);
 void spawBullet(Bullet bullets[], int count, float x, float y);
-
+void updateBullets(Bullet bullets[], int count, float deltaTime);
+void drawBullets(const Bullet bullets[], int count);
 #endif
